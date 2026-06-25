@@ -1,26 +1,34 @@
 # IT Company Landing Page
 
-Учебный лендинг IT-компании, созданный на HTML и CSS.
+Responsive landing page for an IT company built with HTML and CSS.
 
-## Что реализовано
+## Live Demo
 
-- Семантическая HTML-разметка
-- Адаптивная верстка
+[Open website](https://barbaris-ivanov.github.io/it-company-landing/)
+
+## Project Description
+
+This is a training landing page created as a portfolio project for practicing modern HTML and CSS layout.
+
+The page includes a hero section, services, advantages, portfolio examples, client reviews, contact information and a feedback form.
+
+## Features
+
+- Semantic HTML5 markup
+- Responsive layout
 - Flexbox
-- Hero Section
-- Блок услуг
-- Преимущества
-- Портфолио
-- Отзывы
-- Контакты и форма обратной связи
+- Media Queries
+- Hover effects
+- Contact form layout
+- GitHub Pages deployment
 
-## Технологии
+## Technologies
 
 - HTML5
 - CSS3
-- Flexbox
-- Media Queries
+- Git
+- GitHub Pages
 
-## Автор
+## Author
 
-Учебный проект для портфолио.
+Egor
